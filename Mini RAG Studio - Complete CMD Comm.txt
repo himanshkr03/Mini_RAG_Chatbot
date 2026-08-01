@@ -1,0 +1,203 @@
+Mini RAG Studio - Complete CMD Commands
+
+Step 1: Create Project Folder
+
+
+mkdir Mini_RAG_Chatbot
+
+cd Mini_RAG_Chatbot
+
+Step 2: Create Virtual Environment
+
+python -m venv rag_env
+
+
+Step 3: Activate Virtual Environment
+
+rag_env\Scripts\activate
+
+Step 4: Upgrade pip
+
+python -m pip install --upgrade pip
+
+
+Step 5: Install Required Libraries
+
+
+pip install streamlit python-dotenv pypdf langchain langchain-community langchain-text-splitters langchain-huggingface langchain-google-genai sentence-transformers faiss-cpu chromadb torch torchvision transformers
+
+Step 6: Verify Installation
+
+pip list
+
+pip freeze
+
+
+Step 7: Create Project Structure
+
+mkdir data
+
+mkdir database
+
+mkdir utils
+
+
+Step 8: Create Files
+
+Main File: type nul > app.py
+
+Environment File: type nul > .env
+ 
+Requirement File : type nul > requirements.txt
+
+
+>>>>>>Utility Files<<<<<<<<<
+
+type nul > utils\loader.py
+
+type nul > utils\splitter.py
+
+type nul > utils\embeddings.py
+
+type nul > utils\vectorstore.py
+
+type nul > utils\rag_chain.py
+
+
+
+Step 10: Write Code in specific files
+
+loader.py
+splitter.py
+embeddings.py
+vectorstore.py
+rag_chain.py
+app.py
+
+Step 11: Add PDF
+
+data/
+data/
+    Attention_Is_All_You_Need.pdf
+
+
+Step 12: Create .env
+
+Visit : https://aistudio.google.com/app/api-keys
+
+GOOGLE_API_KEY=YOUR_API_KEY
+
+
+
+GOOGLE_API_KEY=
+
+
+
+
+
+VERIFY AND TEST UTILITY FILES
+
+type nul > test_gemini.py
+
+type nul > test_loader.py
+
+type nul > test_splitter.py
+
+type nul > test_embedding.py
+
+type nul > test_faiss.py
+
+type nul > test_rag.py
+
+TEST UTILITY FILES
+
+python test_loader.py
+python test_splitter.py
+python test_embedding.py
+python test_faiss.py
+python test_chroma.py
+python test_rag.py
+
+
+
+Step 13: Run Streamlit
+
+streamlit run app.py
+
+
+Step 14: Browser Opens
+http://localhost:8501
+
+
+
+Step 15: Upload PDF
+Attention_Is_All_You_Need.pdf
+
+
+Step 16: Build Database
+
+Click --> Build Database
+
+Loading PDF...
+
+Splitting...
+
+Creating Embeddings...
+
+Creating FAISS...
+
+Database Ready
+
+
+Step 17: Ask Questions
+
+What is Transformer?
+Explain Self Attention.
+What is Positional Encoding?
+
+Step 18: Stop Streamlit
+
+CTRL + C
+
+
+Step 19: Next Time Open Project
+
+cd Mini_RAG_Chatbot
+
+rag_env\Scripts\activate
+
+streamlit run app.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mini_RAG_Studio/
+│
+├── app.py
+├── data/
+│     └── sample.pdf
+│
+├── utils/
+│     ├── loader.py
+│     ├── splitter.py
+│     ├── embeddings.py
+│     ├── vectorstore.py
+│     └── rag_chain.py
+│
+├── test_loader.py
+├── test_splitter.py
+├── test_embedding.py
+├── test_faiss.py
+├── test_chroma.py
+├── test_rag.py
+
